@@ -1,0 +1,325 @@
+{
+  "teacherAuth": null,
+  "academicYears": [
+    {
+      "id": "ay-2024-genap",
+      "label": "2024/2025",
+      "semester": "Genap",
+      "kkm": 75,
+      "isActive": false,
+      "createdAt": "2026-12-06T14:08:23.718Z"
+    },
+    {
+      "id": "ay-2025-ganjil",
+      "label": "2025/2026",
+      "semester": "Ganjil",
+      "kkm": 75,
+      "isActive": true,
+      "createdAt": "2026-12-06T14:08:23.718Z"
+    }
+  ],
+  "students": [
+    {
+      "id": "stu-prev-1",
+      "nis": "2425001",
+      "name": "Ahmad Fauzan Ramadhan",
+      "className": "XI TJKT 1",
+      "academicYearId": "ay-2024-genap",
+      "gender": "Laki-laki",
+      "createdAt": "2026-12-06T14:08:23.718Z",
+      "updatedAt": "2026-12-06T14:08:23.718Z"
+    },
+    {
+      "id": "stu-prev-2",
+      "nis": "2425002",
+      "name": "Siti Nurhaliza Putri",
+      "className": "XI TJKT 1",
+      "academicYearId": "ay-2024-genap",
+      "gender": "Perempuan",
+      "createdAt": "2026-12-06T14:08:23.718Z",
+      "updatedAt": "2026-12-06T14:08:23.718Z"
+    },
+    {
+      "id": "stu-prev-3",
+      "nis": "2425003",
+      "name": "Dimas Pratama Wijaya",
+      "className": "XI TJKT 2",
+      "academicYearId": "ay-2024-genap",
+      "gender": "Laki-laki",
+      "createdAt": "2026-12-06T14:08:23.718Z",
+      "updatedAt": "2026-12-06T14:08:23.718Z"
+    },
+    {
+      "id": "stu-prev-4",
+      "nis": "2425004",
+      "name": "Nadia Kusuma Wardani",
+      "className": "XI TJKT 2",
+      "academicYearId": "ay-2024-genap",
+      "gender": "Perempuan",
+      "createdAt": "2026-12-06T14:08:23.718Z",
+      "updatedAt": "2026-12-06T14:08:23.718Z"
+    },
+    {
+      "id": "stu-act-1",
+      "nis": "2425001",
+      "name": "Ahmad Fauzan Ramadhan",
+      "className": "XII TJKT 1",
+      "academicYearId": "ay-2025-ganjil",
+      "gender": "Laki-laki",
+      "createdAt": "2026-12-06T14:08:23.718Z",
+      "updatedAt": "2026-12-06T14:08:23.718Z"
+    },
+    {
+      "id": "stu-act-2",
+      "nis": "2425002",
+      "name": "Siti Nurhaliza Putri",
+      "className": "XII TJKT 1",
+      "academicYearId": "ay-2025-ganjil",
+      "gender": "Perempuan",
+      "createdAt": "2026-12-06T14:08:23.718Z",
+      "updatedAt": "2026-12-06T14:08:23.718Z"
+    },
+    {
+      "id": "stu-act-3",
+      "nis": "2425003",
+      "name": "Dimas Pratama Wijaya",
+      "className": "XII TJKT 2",
+      "academicYearId": "ay-2025-ganjil",
+      "gender": "Laki-laki",
+      "createdAt": "2026-12-06T14:08:23.718Z",
+      "updatedAt": "2026-12-06T14:08:23.718Z"
+    },
+    {
+      "id": "stu-act-4",
+      "nis": "2526101",
+      "name": "Bima Sakti Nugroho",
+      "className": "XI TJKT 1",
+      "academicYearId": "ay-2025-ganjil",
+      "gender": "Laki-laki",
+      "createdAt": "2026-12-06T14:08:23.718Z",
+      "updatedAt": "2026-12-06T14:08:23.718Z"
+    },
+    {
+      "id": "stu-act-5",
+      "nis": "2526102",
+      "name": "Rani Puspita Sari",
+      "className": "XI TJKT 1",
+      "academicYearId": "ay-2025-ganjil",
+      "gender": "Perempuan",
+      "createdAt": "2026-12-06T14:08:23.718Z",
+      "updatedAt": "2026-12-06T14:08:23.718Z"
+    },
+    {
+      "id": "stu-act-6",
+      "nis": "2526103",
+      "name": "Bagas Aditya Mahendra",
+      "className": "XI TJKT 2",
+      "academicYearId": "ay-2025-ganjil",
+      "gender": "Laki-laki",
+      "createdAt": "2026-12-06T14:08:23.718Z",
+      "updatedAt": "2026-12-06T14:08:23.718Z"
+    },
+    {
+      "id": "stu-act-7",
+      "nis": "2526104",
+      "name": "Dewi Anggraini Lestari",
+      "className": "XI TJKT 2",
+      "academicYearId": "ay-2025-ganjil",
+      "gender": "Perempuan",
+      "createdAt": "2026-12-06T14:08:23.718Z",
+      "updatedAt": "2026-12-06T14:08:23.718Z"
+    },
+    {
+      "id": "stu-7985d733",
+      "nis": "2526106",
+      "name": "Ririn Purwani",
+      "className": "XI TJKT 1",
+      "academicYearId": "ay-2025-ganjil",
+      "gender": "Perempuan",
+      "createdAt": "2026-12-06T14:51:08.987Z",
+      "updatedAt": "2026-12-06T14:51:08.987Z"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "acc-471e1fac",
+      "nis": "2425001",
+      "passwordHash": "8302c2cfe787e7804376ee936e742419:2ed75e579a1c512ec4cc4cc2d2235bf8f9caa796392f849aed86cb422136ac5e1fd1781de8fe7867f2a5c1f5d96918a9b40e8e0baa6ece5e35f6a5f982e73651",
+      "isActive": true,
+      "createdAt": "2026-12-06T14:14:24.213Z",
+      "updatedAt": "2026-12-06T14:15:49.397Z"
+    }
+  ],
+  "grades": [
+    {
+      "id": "grd-stu-prev-1",
+      "studentId": "stu-prev-1",
+      "academicYearId": "ay-2024-genap",
+      "subject": "Instalasi Jaringan Nirkabel",
+      "quizScore": 80,
+      "practiceScore": 86,
+      "assignmentScore": 84,
+      "finalScore": 84,
+      "feedback": "Pemahaman topologi Point-to-Point dan konfigurasi Access Point sudah sangat baik.",
+      "quizAttemptCount": 1,
+      "lastQuizAt": "2026-12-06T14:08:23.718Z",
+      "updatedAt": "2026-12-06T14:08:23.718Z"
+    },
+    {
+      "id": "grd-stu-prev-2",
+      "studentId": "stu-prev-2",
+      "academicYearId": "ay-2024-genap",
+      "subject": "Instalasi Jaringan Nirkabel",
+      "quizScore": 87,
+      "practiceScore": 90,
+      "assignmentScore": 88,
+      "finalScore": 89,
+      "feedback": "Sangat teliti saat melakukan site survey RSSI dan pemetaan kanal non-overlapping.",
+      "quizAttemptCount": 1,
+      "lastQuizAt": "2026-12-06T14:08:23.718Z",
+      "updatedAt": "2026-12-06T14:08:23.718Z"
+    },
+    {
+      "id": "grd-stu-prev-3",
+      "studentId": "stu-prev-3",
+      "academicYearId": "ay-2024-genap",
+      "subject": "Instalasi Jaringan Nirkabel",
+      "quizScore": 60,
+      "practiceScore": 72,
+      "assignmentScore": 70,
+      "finalScore": 68,
+      "feedback": "Perlu pendampingan tambahan pada materi Fresnel Zone dan perhitungan Link Budget.",
+      "quizAttemptCount": 1,
+      "lastQuizAt": "2026-12-06T14:08:23.718Z",
+      "updatedAt": "2026-12-06T14:08:23.718Z"
+    },
+    {
+      "id": "grd-stu-prev-4",
+      "studentId": "stu-prev-4",
+      "academicYearId": "ay-2024-genap",
+      "subject": "Instalasi Jaringan Nirkabel",
+      "quizScore": 73,
+      "practiceScore": 78,
+      "assignmentScore": 80,
+      "finalScore": 77,
+      "feedback": "Menunjukkan peningkatan baik pada praktik instalasi PoE dan keamanan WPA2/WPA3.",
+      "quizAttemptCount": 1,
+      "lastQuizAt": "2026-12-06T14:08:23.718Z",
+      "updatedAt": "2026-12-06T14:08:23.718Z"
+    },
+    {
+      "id": "grd-stu-act-1",
+      "studentId": "stu-act-1",
+      "academicYearId": "ay-2025-ganjil",
+      "subject": "Instalasi Jaringan Nirkabel",
+      "quizScore": 87,
+      "practiceScore": 88,
+      "assignmentScore": 85,
+      "finalScore": 87,
+      "feedback": "Konsisten tuntas. Mampu menganalisis interferensi kanal 2,4 GHz secara mandiri.",
+      "quizAttemptCount": 1,
+      "lastQuizAt": "2026-12-06T14:08:23.718Z",
+      "updatedAt": "2026-12-06T14:08:23.718Z"
+    },
+    {
+      "id": "grd-stu-act-2",
+      "studentId": "stu-act-2",
+      "academicYearId": "ay-2025-ganjil",
+      "subject": "Instalasi Jaringan Nirkabel",
+      "quizScore": 93,
+      "practiceScore": 92,
+      "assignmentScore": 90,
+      "finalScore": 92,
+      "feedback": "Capaian sangat memuaskan. Siap menjadi tutor sebaya pada praktik Multi-SSID VLAN.",
+      "quizAttemptCount": 1,
+      "lastQuizAt": "2026-12-06T14:08:23.718Z",
+      "updatedAt": "2026-12-06T14:08:23.718Z"
+    },
+    {
+      "id": "grd-stu-act-3",
+      "studentId": "stu-act-3",
+      "academicYearId": "ay-2025-ganjil",
+      "subject": "Instalasi Jaringan Nirkabel",
+      "quizScore": 67,
+      "practiceScore": 74,
+      "assignmentScore": 72,
+      "finalScore": 71,
+      "feedback": "Perlu penguatan konsep DHCP VLAN dan latihan kuis ulang untuk mencapai KKM 75.",
+      "quizAttemptCount": 1,
+      "lastQuizAt": "2026-12-06T14:08:23.718Z",
+      "updatedAt": "2026-12-06T14:08:23.718Z"
+    },
+    {
+      "id": "grd-stu-act-4",
+      "studentId": "stu-act-4",
+      "academicYearId": "ay-2025-ganjil",
+      "subject": "Instalasi Jaringan Nirkabel",
+      "quizScore": 80,
+      "practiceScore": 82,
+      "assignmentScore": 78,
+      "finalScore": 80,
+      "feedback": "Baik dalam perakitan kabel PoE dan pengujian jangkauan antena omnidirectional.",
+      "quizAttemptCount": 1,
+      "lastQuizAt": "2026-12-06T14:08:23.718Z",
+      "updatedAt": "2026-12-06T14:08:23.718Z"
+    },
+    {
+      "id": "grd-stu-act-5",
+      "studentId": "stu-act-5",
+      "academicYearId": "ay-2025-ganjil",
+      "subject": "Instalasi Jaringan Nirkabel",
+      "quizScore": null,
+      "practiceScore": 84,
+      "assignmentScore": 82,
+      "finalScore": 83,
+      "feedback": "Praktik instalasi selesai dengan baik; silakan kerjakan Quiz Interaktif 15 soal.",
+      "quizAttemptCount": 0,
+      "lastQuizAt": null,
+      "updatedAt": "2026-12-06T14:08:23.718Z"
+    },
+    {
+      "id": "grd-stu-act-6",
+      "studentId": "stu-act-6",
+      "academicYearId": "ay-2025-ganjil",
+      "subject": "Instalasi Jaringan Nirkabel",
+      "quizScore": 60,
+      "practiceScore": 68,
+      "assignmentScore": 70,
+      "finalScore": 66,
+      "feedback": "Belum mencapai KKM. Disarankan mengulang materi standar 802.11 dan analisis dBm.",
+      "quizAttemptCount": 1,
+      "lastQuizAt": "2026-12-06T14:08:23.718Z",
+      "updatedAt": "2026-12-06T14:08:23.718Z"
+    },
+    {
+      "id": "grd-stu-act-7",
+      "studentId": "stu-act-7",
+      "academicYearId": "ay-2025-ganjil",
+      "subject": "Instalasi Jaringan Nirkabel",
+      "quizScore": null,
+      "practiceScore": 80,
+      "assignmentScore": 85,
+      "finalScore": 82,
+      "feedback": "Menunggu penyelesaian Quiz Interaktif sebagai komponen nilai teori.",
+      "quizAttemptCount": 0,
+      "lastQuizAt": null,
+      "updatedAt": "2026-12-06T14:08:23.718Z"
+    },
+    {
+      "id": "grd-stu-7985d733",
+      "studentId": "stu-7985d733",
+      "academicYearId": "ay-2025-ganjil",
+      "subject": "Instalasi Jaringan Nirkabel",
+      "quizScore": null,
+      "practiceScore": null,
+      "assignmentScore": null,
+      "finalScore": null,
+      "feedback": "",
+      "quizAttemptCount": 0,
+      "lastQuizAt": null,
+      "updatedAt": "2026-12-06T14:51:08.987Z"
+    }
+  ],
+  "quizAttempts": [],
+  "teacherAccounts": []
+}

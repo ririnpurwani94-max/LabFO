@@ -1,0 +1,6 @@
+{
+  "name": "SiNilai Nirkabel",
+  "description": "Sistem Penilaian Siswa dan Evaluasi Pembelajaran Instalasi Jaringan Nirkabel SMK Multi-Tahun Ajaran",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

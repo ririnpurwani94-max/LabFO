@@ -1,0 +1,13 @@
+id,student_id,academic_year_id,subject,quiz_score,practice_score,assignment_score,final_score,feedback,quiz_attempt_count,last_quiz_at,updated_at
+grd-stu-prev-1,stu-prev-1,ay-2024-genap,Instalasi Jaringan Nirkabel,80,86,84,84,Pemahaman topologi Point-to-Point dan konfigurasi Access Point sudah sangat baik.,1,2026-12-06T14:08:23.718Z,2026-12-06T14:08:23.718Z
+grd-stu-prev-2,stu-prev-2,ay-2024-genap,Instalasi Jaringan Nirkabel,87,90,88,89,Sangat teliti saat melakukan site survey RSSI dan pemetaan kanal non-overlapping.,1,2026-12-06T14:08:23.718Z,2026-12-06T14:08:23.718Z
+grd-stu-prev-3,stu-prev-3,ay-2024-genap,Instalasi Jaringan Nirkabel,60,72,70,68,Perlu pendampingan tambahan pada materi Fresnel Zone dan perhitungan Link Budget.,1,2026-12-06T14:08:23.718Z,2026-12-06T14:08:23.718Z
+grd-stu-prev-4,stu-prev-4,ay-2024-genap,Instalasi Jaringan Nirkabel,73,78,80,77,Menunjukkan peningkatan baik pada praktik instalasi PoE dan keamanan WPA2/WPA3.,1,2026-12-06T14:08:23.718Z,2026-12-06T14:08:23.718Z
+grd-stu-act-1,stu-act-1,ay-2025-ganjil,Instalasi Jaringan Nirkabel,87,88,85,87,"Konsisten tuntas. Mampu menganalisis interferensi kanal 2,4 GHz secara mandiri.",1,2026-12-06T14:08:23.718Z,2026-12-06T14:08:23.718Z
+grd-stu-act-2,stu-act-2,ay-2025-ganjil,Instalasi Jaringan Nirkabel,93,92,90,92,Capaian sangat memuaskan. Siap menjadi tutor sebaya pada praktik Multi-SSID VLAN.,1,2026-12-06T14:08:23.718Z,2026-12-06T14:08:23.718Z
+grd-stu-act-3,stu-act-3,ay-2025-ganjil,Instalasi Jaringan Nirkabel,67,74,72,71,Perlu penguatan konsep DHCP VLAN dan latihan kuis ulang untuk mencapai KKM 75.,1,2026-12-06T14:08:23.718Z,2026-12-06T14:08:23.718Z
+grd-stu-act-4,stu-act-4,ay-2025-ganjil,Instalasi Jaringan Nirkabel,80,82,78,80,Baik dalam perakitan kabel PoE dan pengujian jangkauan antena omnidirectional.,1,2026-12-06T14:08:23.718Z,2026-12-06T14:08:23.718Z
+grd-stu-act-5,stu-act-5,ay-2025-ganjil,Instalasi Jaringan Nirkabel,,84,82,83,Praktik instalasi selesai dengan baik; silakan kerjakan Quiz Interaktif 15 soal.,0,,2026-12-06T14:08:23.718Z
+grd-stu-act-6,stu-act-6,ay-2025-ganjil,Instalasi Jaringan Nirkabel,60,68,70,66,Belum mencapai KKM. Disarankan mengulang materi standar 802.11 dan analisis dBm.,1,2026-12-06T14:08:23.718Z,2026-12-06T14:08:23.718Z
+grd-stu-act-7,stu-act-7,ay-2025-ganjil,Instalasi Jaringan Nirkabel,,80,85,82,Menunggu penyelesaian Quiz Interaktif sebagai komponen nilai teori.,0,,2026-12-06T14:08:23.718Z
+grd-stu-7985d733,stu-7985d733,ay-2025-ganjil,Instalasi Jaringan Nirkabel,,,,,,0,,2026-12-06T14:51:08.987Z
